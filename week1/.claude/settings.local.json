@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jupyter nbconvert:*)",
+      "Bash(uv run:*)",
+      "Bash(uvx --from nbconvert --with jupyter --with ipykernel --with python-dotenv --with openai jupyter-nbconvert --to notebook --execute week1/day5.ipynb --output day5_executed.ipynb)",
+      "Bash(uvx --from nbconvert --with jupyter --with ipykernel --with python-dotenv --with openai --with requests --with beautifulsoup4 jupyter-nbconvert --to notebook --execute week1/day5.ipynb --output day5_executed.ipynb)",
+      "Bash(uvx --from nbconvert --with jupyter --with ipykernel --with python-dotenv --with openai --with requests --with beautifulsoup4 jupyter-nbconvert --to notebook --execute \"week1/week1 EXERCISE.ipynb\" --output \"week1 EXERCISE_executed.ipynb\")"
+    ]
+  }
+}

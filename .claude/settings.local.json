@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell:*)",
+      "WebFetch(domain:colab.research.google.com)",
+      "WebFetch(domain:drive.google.com)",
+      "WebFetch(domain:docs.google.com)",
+      "Bash(git ls-tree *)",
+      "Bash(git show *)"
+    ]
+  }
+}
